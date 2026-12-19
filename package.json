@@ -11,9 +11,7 @@
   },
   "scripts": {
     "prettier": "prettier --write './**/*.js'",
-    "test": "mocha",
-    "cov": "npm run coveralls",
-    "coveralls": "istanbul cover node_modules/mocha/bin/_mocha --report lcovonly -- -R spec && cat ./coverage/lcov.info | coveralls && rm -rf ./coverage"
+    "test": "mocha"
   },
   "typings": "./lib/scanf.d.ts",
   "repository": {
@@ -33,10 +31,13 @@
   },
   "homepage": "https://github.com/Lellansin/node-scanf",
   "devDependencies": {
-    "coveralls": "^3.1.1",
-    "istanbul": "^0.4.2",
     "mocha": "^5.2.0",
     "prettier": "^1.18.2",
     "should": "^11.1.1"
+  },
+  "overrides": {
+    "diff": "^3.5.1",
+    "minimatch": "^3.1.5",
+    "minimist": "^0.2.4"
   }
 }
